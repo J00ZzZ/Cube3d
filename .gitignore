@@ -1,0 +1,28 @@
+# Files
+cub3d
+test.c
+demo
+
+# Filetypes
+*.o
+
+# Folders
+.vscode
+assets
+trash
+# lib
+
+# ------dynamic ignoring------
+# # ignore everything
+# *
+
+# #Whitelist
+# !*/
+# !*.c
+# !*.h
+# !.gitignore
+# !Makefile
+
+# #Exceptions
+# .vscode
+# lib
